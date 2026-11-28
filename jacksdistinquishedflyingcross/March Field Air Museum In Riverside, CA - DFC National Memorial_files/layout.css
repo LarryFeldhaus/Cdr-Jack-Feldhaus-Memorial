@@ -1,0 +1,529 @@
+
+body
+{
+	background: #000;
+	background-image: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_body.jpg);
+	background-repeat: no-repeat;
+	background-position: -84px -425px;
+}
+
+
+.diyw #wrapper {
+	background: none;
+	padding-top: 36px;
+}
+
+.diyw #wrapperShadowLeft,
+.diyw #wrapperShadowRight{
+	display: none;
+}
+
+.diyw #navigation {
+	background: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_navigation.png) top center no-repeat;
+	padding-top:10px;
+}
+
+.diyw .first {
+	height: 11px;
+	background: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_firstSeparator.png) top left no-repeat;
+	display:none;
+}
+
+.diyw .second {
+	height: 30px;
+	background: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_secondSeparator.png) top left no-repeat;
+}
+
+.diyw .third{
+	height: 35px;
+	background: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_thirdSeparator.png) bottom left no-repeat;
+}
+
+.diyw #header {
+	background: #fff;
+	height: auto;
+	padding: 10px;
+}
+
+.diyw #content {
+	background-color: transparent;
+	padding-bottom: 24px;
+}
+
+.diyw #mainWrapper {
+	background-color: transparent;
+	background-image: none;
+}
+
+.diyw #mainWrapper .top,
+.diyw #mainWrapper .bottom {
+	display: none;
+}
+
+.diyw #mainWrapper .center {
+	background-color: transparent;
+	background-image: none;
+	background-repeat: repeat;
+}
+
+.diyw #footerCenterContent {
+	padding: 20px;
+}
+
+.diyw #mainTop,
+.diyw #mainBottom {
+	display: none;
+}
+
+.diyw #sidebarWrapper {
+	background-color: transparent;
+	background-image: none;
+	background-repeat: repeat;
+}
+
+.diyw #sidebarWrapper .top,
+.diyw #sidebarWrapper .bottom {
+	display: none;
+}
+
+.diyw #sidebarWrapper .center {
+	background-color: transparent;
+	background-image: none;
+	background-repeat: repeat;
+}
+
+.diyw #sidebarWrapper .navigation {
+	background-color: transparent;
+	background-image: none;
+	background-repeat: repeat;
+	margin-left: 12px;
+	margin-right: 12px;
+}
+
+.diyw #sidebarWrapper .content {
+	background-color: transparent;
+	background-image: none;
+	background-repeat: repeat;
+	padding: 36px 36px 0 12px;
+}
+
+.diyw #footer {
+	background-color: transparent;
+	background-image: none;
+	background-repeat: repeat;
+}
+
+.diyw #footer .top,
+.diyw #footer .bottom {
+	display: none;
+}
+
+.diyw #footer .center {
+	background-color: transparent;
+	background-image: none;
+	background-repeat: repeat;
+}
+
+.diyw #footer .content {
+	padding: 20px;
+}
+
+
+body .diyw
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #fff;
+}
+.diyw p,.diyw td {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #fff;
+}
+
+.diyw #mainNav1,
+.diyw #mainNav2,
+.diyw #mainNav3 {
+   margin:0;
+}
+
+.diyw #mainNav1 a,
+.diyw #mainNav1 a:link,
+.diyw #mainNav1 a:visited {
+	text-decoration: none;
+	text-transform: uppercase;
+	font-size: 12px;
+	color: #fff;
+	background-image: none;
+}
+
+.diyw #mainNav1 a span {
+	display: block;
+	padding: 0 20px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	border-right: 1px solid  #7eb61c;
+}
+
+.diyw #mainNav1 a.parent,
+.diyw #mainNav1 a.parent:hover,
+.diyw #mainNav1 a.current,
+.diyw #mainNav1 a.current:hover {
+	color: #7eb61c;
+	background-color: transparent;
+	background-image: none;
+}
+
+.diyw #mainNav1 a:hover,
+.diyw #mainNav1 a:active,
+.diyw #mainNav1 a:focus {
+	color: #7eb61c;
+	background-color: transparent;
+	background-image: none;
+}
+
+.diyw #sidebarWrapper ul#mainNav2 li:first-child{
+	background: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_subnavTop.png) top left no-repeat;
+}
+
+.diyw #sidebarWrapper ul#mainNav3 li:first-child{
+	background-image: none;
+}
+
+.diyw #sidebarWrapper #mainNav2 {
+	background: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_subnavBottom.png) bottom left no-repeat;
+	padding: 12px 0 34px 0;
+}
+
+.diyw #sidebarWrapper #mainNav2 a,
+.diyw #sidebarWrapper #mainNav2 a:link,
+.diyw #sidebarWrapper #mainNav2 a:visited {
+	color: #fff;
+	background: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_subnav_line.png) left bottom repeat-x;
+	text-decoration: none;
+	margin-left: 9px;
+	margin-right: 9px;
+}
+
+.diyw #sidebarWrapper #mainNav2 span {
+	text-decoration: none;
+	font-size: 12px;
+	padding: 10px 20px 10px 30px;
+	line-height: 16px;
+}
+
+.diyw #sidebarWrapper #mainNav2 a.parent {
+	color: #fff;
+}
+
+.diyw #sidebarWrapper #mainNav2 a.current,
+.diyw #sidebarWrapper #mainNav2 a.current:hover {
+	color: #7eb61c;
+}
+
+.diyw #sidebarWrapper #mainNav2 a:hover,
+.diyw #sidebarWrapper #mainNav2 a:active,
+.diyw #sidebarWrapper #mainNav2 a:focus {
+	color: #7eb61c;
+}
+
+.diyw #sidebarWrapper #mainNav3 a,
+.diyw #sidebarWrapper #mainNav3 a:link,
+.diyw #sidebarWrapper #mainNav3 a:visited {
+	color: #fff;
+	background: url(https://web.archive.org/web/20210501151021im_/https://www.marchfield.org/s/img/mt_subnav_line.png) left bottom repeat-x;
+	margin-left: 9px;
+	margin-right: 9px;
+}
+
+.diyw #sidebarWrapper #mainNav3 span {
+	text-decoration: none;
+	font-size: 12px;
+	padding: 10px 10px 10px 62px;
+	line-height: 16px;
+}
+
+.diyw #sidebarWrapper #mainNav3 a.current {
+	color: #7eb61c;
+}
+
+.diyw #sidebarWrapper #mainNav3 a:hover,
+.diyw #sidebarWrapper #mainNav3 a:active,
+.diyw #sidebarWrapper #mainNav3 a:focus {
+	color: #7eb61c;
+}
+
+.diyw a,
+.diyw a:link,
+.diyw a:visited {
+	color: #cbc9c9;
+	text-decoration: underline;
+}
+
+.diyw #mainWrapper .content  p {
+	line-height: 19px;
+	color: #cbc9c9;
+}
+
+.diyw #mainWrapper .content h1 {
+	font-size: 22px;
+	color: #cbc9c9;
+	font-weight: bold;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+.diyw #mainWrapper .content table h1 {
+	font-size: 20px;
+	color: #cbc9c9;
+	font-weight: bold;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+.diyw #mainWrapper .content  h2 {
+	font-size: 18px;
+	color: #cbc9c9;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+}
+
+.diyw #mainWrapper .content  h3 {
+	font-size: 16px;
+	color: #cbc9c9;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+}
+
+.diyw #sidebarWrapper a,
+.diyw #sidebarWrapper a:link,
+.diyw #sidebarWrapper a:visited {
+	color: #cbc9c9;
+	text-decoration: underline;
+}
+
+.diyw #sidebarWrapper .content p ,
+.diyw #sidebarWrapper .content td {
+	color: #fff;
+	font-size: 12px;
+	line-height: 16px;
+}
+
+.diyw #sidebarWrapper .content h1 {
+	font-size: 22px;
+	color: #fff;
+	font-weight: normal;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+.diyw #sidebarWrapper .content h2 {
+	font-size: 18px;
+	color: #fff;
+	font-weight: normal;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+.diyw #sidebarWrapper .content h3 {
+	font-size: 16px;
+	color: #fff;
+	font-weight: normal;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+.diyw #footer {
+	color: #2a604c;
+}
+
+.diyw #footer a {
+	color: #2a604c;
+	text-decoration: none;
+}
+
+
+body
+{
+	margin: 0;
+	padding: 0;
+}
+
+
+.diyw img, .diyw a img {
+	border: 0;
+}
+
+.diyw img {
+	display: block;
+}
+
+.diyw #wrapper {
+	width: 960px;
+	position: relative;
+}
+
+.diyw #wrapperShadowLeft,
+.diyw #wrapperShadowRight {
+	position: absolute;
+	top: 0;
+	height: 100%;
+	width: 16px;
+}
+
+.diyw #wrapperShadowLeft {
+	left: -16px;
+}
+
+.diyw #wrapperShadowRight {
+	right: -16px;
+}
+
+.diyw .center {
+	margin: 0 auto;
+}
+
+.diyw #header {
+	position: relative;
+	width: 100%;
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.diyw #header div#emotion-header {
+	margin: 0 auto;
+}
+
+.diyw #navigation {
+	width: 100%;
+	position: relative;
+}
+
+.diyw .separator {
+	width: 100%;
+}
+
+.diyw #sidebarWrapper .navigation {
+	position: relative;
+}
+
+.diyw #mainNav2 a,
+.diyw #mainNav2 a:link,
+.diyw #mainNav2 a:visited {
+	white-space: normal;
+	word-wrap: break-word;
+}
+
+.diyw #mainNav1,
+.diyw #mainNav2,
+.diyw #mainNav3 {
+	list-style: none;
+	padding-left: 0;
+	padding-right: 0;
+	text-align: left;
+	margin-left: 0;
+	margin-right: 0;
+	white-space: nowrap;
+}
+
+.diyw #mainNav1 a,
+.diyw #mainNav2 a,
+.diyw #mainNav3 a {
+	display: block;
+}
+
+.diyw #mainNav1:after,
+.diyw #mainNav2:after,
+.diyw #mainNav3:after {
+	zoom: 1;
+	content: ".";
+	display: block;
+	height: 0;
+	clear: both;
+	visibility: hidden;
+}
+
+.diyw #mainNav1 li,
+.diyw #mainNav2 li {
+	float: left;
+}
+
+.diyw #mainNav2 li {
+	clear: both;
+	width: 100%;
+}
+
+.diyw #mainNav2,
+.diyw #mainNav3 {
+	width: 100%;
+}
+
+.diyw #mainNav2 a,
+.diyw #mainNav3 a {
+	max-width: 320px;
+}
+
+.diyw #mainNav2 span{
+	display: block;
+}
+
+.diyw #mainWrapper {
+	float: left;
+	width: 640px;
+	position: relative;
+}
+
+.diyw #mainWrapper .center {
+	padding: 0;
+	width: 580px;
+	min-height: 400px;
+}
+
+.diyw #sidebarWrapper {
+	float: left;
+	width: 320px;
+	min-height: 400px;
+	position: relative;
+}
+
+.diyw #sidebarWrapper .top,
+.diyw #sidebarWrapper .center,
+.diyw #sidebarWrapper .bottom,
+.diyw #mainWrapper .top,
+.diyw #mainWrapper .bottom,
+.diyw #footer,
+.diyw #footer .top,
+.diyw #footer .center,
+.diyw #footer .bottom {
+	width: 100%;
+}
+
+.diyw #footer .center{
+	display: block;
+}
+
+.diyw #sidebarWrapper .top,
+.diyw #sidebarWrapper .center,
+.diyw #sidebarWrapper .bottom,
+.diyw #mainWrapper .top,
+.diyw #mainWrapper .center,
+.diyw #mainWrapper .bottom,
+.diyw #footer,
+.diyw #footer .top,
+.diyw #footer .center,
+.diyw #footer .bottom {
+	position: relative;
+	float: left;
+}
+
+
+/*
+     FILE ARCHIVED ON 15:10:21 May 01, 2021 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 17:58:10 Jun 02, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.457
+  load_resource: 335.641 (2)
+  PetaboxLoader3.resolve: 262.367 (2)
+  PetaboxLoader3.datanode: 14.801 (2)
+*/

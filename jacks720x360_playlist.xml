@@ -1,0 +1,29 @@
+<!-- Example Playlist file - customize for your own use. 
+Full instructions at http://www.mediacollege.com/flash/media-player/720x360/playlist.html -->
+<playlist>
+   <folder label="Jack's Funeral">
+      <file label="Funeral Mass" url="http://www.esnips.com/doc/549bea08-3577-4630-8625-a664ef64a051/Jacks_funeral_church.flv" desc="Funeral Mass at Arlington"/>
+      <file label="Jack's Funeral Procession Start" url="http://www.esnips.com/doc/2b059f32-5c59-4f72-868b-e9a85a8cb644/Jacks_funeral_start_procession.flv" desc="Jack's Funeral Procession Start"/>
+      <file label="Jack's Funeral Procession" url="http://www.esnips.com/doc/4514ea58-5a3d-43c8-8770-9cfd39789b62/Jacks_funeral_procession.flv" desc="Jack's Funeral Procession"/>
+      <file label="Jack's Graveside Service" url="http://www.esnips.com/doc/70708615-01ae-4728-81c2-ea8d79c11dd0/Jacks_graveside_service.flv" desc="Jack's Graveside Service"/>
+      <file label="Jack's Graveside Service Ending" url="http://www.esnips.com/doc/02666fee-044f-4e5e-9ebe-11b7ec87bc4c/Jacks_graveside_ending.flv" desc="Jack's Graveside Service Ending"/>
+   </folder>
+   <folder label="News Stories">
+      <file label="Nashville Channel 4 news report" url="http://www.esnips.com/doc/2aaa63e5-c396-4976-b28e-6c6cec7580ba/Channel_4_at_6.flv" desc="Nashville Channel 4 news report"/>
+   </folder>
+   <folder label="">
+      <file label="" url="" desc=""/>
+      <file label="" url="" desc=""/>
+      <file label="" url="" desc=""/>
+   </folder>
+   <folder label="">
+      <file label="" url="" desc=""/>
+   </folder>
+   <folder label="">
+      <file label="" url="" desc=""/>
+   </folder>
+   <folder label="">
+      <file label="" url="" desc=""/>
+      <file label="" url="" desc=""/>
+   </folder>
+</playlist>
